@@ -242,3 +242,4 @@ Target customer of our service are as follows:
 
 ## User Interface Requirements
 
+![제목 없음-2022-10-07-2157](https://user-images.githubusercontent.com/33917774/195071581-1a50334c-9422-49d6-ad19-71ce5c8ef0ad.png)
