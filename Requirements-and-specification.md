@@ -24,9 +24,9 @@
 
 ## Project Abstract 
 
-Have you ever wanted to keep a journal of the places you loved, but ended up giving it up because you found it to be involving too much effort? Or have you ever wanted to know where other people usually hang out, especially when you plan for a date? That's where *Footprinter* comes in. *Footprinter* makes it a breeze to keep track of your trip, by extensively utilizing the metadata of every photo you've taken and uploaded.
+Have you ever wanted to keep a journal of the places you loved, but ended up giving it up because you found it involving too much effort? Or have you ever wanted to know where other people usually hang out, especially when you plan for a date? That's where *Footprinter* comes in. *Footprinter* makes it a breeze to keep track of your trip, by extensively utilizing the metadata of every photo you've taken and uploaded.
 
-With *Footprinter*, you can upload the photos of the places you've visted on a specific day, and *Footprinter* will analyze the metadata and create footprints for you. In particular, *Footprinter* will predict the place(e.g. restaurant, coffee shop) at which the photo was taken.
+With *Footprinter*, you can upload the photos of the places you've visited on a specific day, and *Footprinter* will analyze the metadata and create footprints for you. In particular, *Footprinter* will predict the place(e.g. restaurant, coffee shop) at which the photo was taken.
 
 You can upload photos of the places and write a simple comment you'd like to share or remember. *Footprinter* will automatically create a trace — a collection of footprints — which basically summarizes all the activities you've done on that day. Moreover, you can explore traces shared by other users. You may want to press a like button if it was helpful and scrap that trace for later use.
 
@@ -39,7 +39,7 @@ You can upload photos of the places and write a simple comment you'd like to sha
 Target customer of our service are as follows:
 - Couples who want to record their memories.
 - Anyone who wants to keep a journal for their favorite places.
-- Anyone who often has a hard time when planning for a day trip.
+- Anyone who often has a hard time planning a day trip.
 
 ## Competitive Landscape
 
@@ -51,10 +51,10 @@ Target customer of our service are as follows:
 
 ### Differences
 
-- Unlike competitors, `Footprinters` focuses on recording where you went. You can keep your travel diary comfortably with pictures and a little text.
+- Unlike competitors, `Footprinters` focuses on recording where you went. You can effortlessly keep your travel diary with pictures and simple comments.
 - You can record the exact location, not the coordinates, using the metadata of the photo and the online map API.
 - `Footprinters` visualizes the places you have been so far that you can see them at a glance on the map, helping you remember your past trips or plan for the future trip.
-- You can get detailed travel route information, not advertisements, through other people's memories.
+- You can get detailed travel route information, without advertisements, through other people's memories.
 
 ## User Stories
 
@@ -72,9 +72,9 @@ Target customer of our service are as follows:
     - When the user logs in successfully, navigate to **Home Page**
     - When the user clicks `SignUp` button, navigate to **Sign Up Page**
 - Exceptions
-    - User fails login (wrong ID or wrong password)
+    - User fails to login (wrong ID or wrong password)
 - Acceptance Test
-    - When the user fills out all the required fields correctly and clicks “sign in” button, the user should see “Login successful”
+    - When the user fills out all the required fields correctly and clicks the sign in button, the user should see the home page.
 
 ### Sign Up Page
 
@@ -84,13 +84,13 @@ Target customer of our service are as follows:
 - Trigger
     - Logged-out user clicks on “sign up” button in **SignIn page**
 - Scenario
-    - The user fills up ID, password, confirm-password and clicks SignUp button
+    - The user enters their ID, password, and confirm password before clicking the sign up button.
     - When the signup is successful, navigate to **Home page**
 - Exceptions
-    - Duplicate or invalid ID
+    - Invalid or duplicate ID
     - Invalid password format
 - Acceptance Test
-    - When the user fills out all the required fields correctly and clicks “sign up” button, the user should see “signup successful”
+    - After correctly filling out all required fields and clicking the "sign up" button, the user should see "Signup Successful."
 
 ### Home Page
 
@@ -121,7 +121,7 @@ Target customer of our service are as follows:
 - Trigger: The user clicks on the `+` button
 - Scenario:
     1. The user selects photos to upload.
-    2. The photos are automatically sorted by timestamp and the location info of photos is automatically added. 
+    2. The photos are automatically sorted by timestamp and the location information of the photos is automatically added. 
     3. The user comments on each photo.
 - Exceptions:
     1. The user does not fill out all comments.
@@ -183,7 +183,7 @@ Target customer of our service are as follows:
     - The page display `Trace` s of other users shared.
     - Each block of `Trace` shows the thumbnail image, a few preview images, brief `Footprint` informations, uploaded users nickname, and **Like button**.
     - The `Trace` you liked will be scrapped into **Liked Traces page.**
-    - Users can access detail information of the `Trace` when they click each `Trace` block.
+    - Users can access detailed information of the `Trace` when they click each `Trace` block.
     (Navigate to **Detail page**.)
 - Exceptions:
     - When clicked `Trace` no longer exists, the page should inform the `Trace` no longer exists.
@@ -196,14 +196,14 @@ Target customer of our service are as follows:
 ### Liked Traces Page
 
 - Feature: List all `Trace` s that user liked.
-- Actors: User want to explore the `Trace`s user liked
+- Actors: User wants to explore the `Trace`s user liked
 - Precondition: The user has to be authenticated.
 - Trigger:
     - User clicked a `Liked Traces` button on navigation bar.
 - Scenario
     - The page display `Trace` s user liked.
     - Each block of `Trace` shows the thumbnail image, a few preview images, brief `Footprint` information, uploaded users nickname, and **Like button**.
-    - Users can access detail information of the `Trace` when they click each `Trace` block.
+    - Users can access detailed information of the `Trace` when they click each `Trace` block.
     (Navigate to **Detail page**.)
     - If user click a **Like button**, the alert will confirm if user really wants to unlike the post, and if user confirms, the `Trace` will be unliked and deleted from **Liked Traces page**.
 - Exceptions:
