@@ -120,21 +120,18 @@ Target customer of our service are as follows:
 - Precondition: The user has to be a registered user and logged-in
 - Trigger: The user clicks on the `+` button
 - Scenario:
-    1. The user selects photos to upload.
-    2. The photos are automatically sorted by timestamp and the location information of the photos is automatically added. 
-    3. The user comments on each photo.
+    - The user selects photos to upload.
+    - The photos are automatically sorted by timestamp and the location information of the photos is automatically added. 
+    - The user comments on each photo.
 - Exceptions:
-    1. The user does not fill out all comments.
-    2. The user does not select any photo to upload.
-    3. When the metadata of photo does not exist, the user should fill out location info.
-    4. When user clicks the `cancle` button, page will confirm the user about it, and when user accepts navigate to **Homepage.**
+    - The user does not fill out all comments.
+    - The user does not select any photo to upload.
+    - When the metadata of photo does not exist, the user should fill out location info.
+    - When user clicks the `cancle` button, page will confirm the user about it, and when user accepts navigate to **Homepage.**
 - Acceptance Test:
-    
-    The user selects one or more photos, and fills out all comments.
-    
-    When the user click `create` button
-    
-    Then the user should see `Your Trace created` and be redirected to detail page 
+    - The user selects one or more photos, and fills out all comments.
+    - When the user click `create` button
+    - Then the user should see `Your Trace created` and be redirected to detail page 
     
 
 ### Trace Editing Page
