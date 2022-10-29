@@ -1,13 +1,13 @@
-<h1>Document Revision History</h1>
+# Document Revision History
 
 ```
 Rev. 1.0 2022-10-29 - initial version
 ```
 
 <h1>System Architecture</h1>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c88a165b-e16d-42e2-a4fc-83c206bb8d4d/Untitled.png" alt="Untitled"></p>
+<p><img src="https://shinhongpark.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc88a165b-e16d-42e2-a4fc-83c206bb8d4d%2FUntitled.png?table=block&id=36bcd96b-cf3f-4123-9984-ea9f1e117a74&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=&cache=v2" alt="Untitled"></p>
 <h1>Model</h1>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bdfbb5c8-3cdd-464c-9f58-adbf1fa64ada/Untitled.png" alt="Untitled"></p>
+<p><img src="https://shinhongpark.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fbdfbb5c8-3cdd-464c-9f58-adbf1fa64ada%2FUntitled.png?table=block&id=0bc95135-f43f-412b-b6f2-969b6158fce8&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=&cache=v2" alt="Untitled"></p>
 <h1>View</h1>
 <ol>
 <li>Sign in (<code>/signin</code>)
@@ -84,13 +84,13 @@ Rev. 1.0 2022-10-29 - initial version
 </li>
 </ol>
 <h1>Controller</h1>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/37194887-3131-4e52-8c02-0e334ad320ad/Untitled.png" alt="Untitled"></p>
+<p><img src="https://shinhongpark.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F37194887-3131-4e52-8c02-0e334ad320ad%2FUntitled.png?table=block&id=0893ce41-fdaa-4760-82a7-21e0085f1951&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=&cache=v2" alt="Untitled"></p>
 <p>The controller design is as shown above. It shows the request - response flow between our views and models. Those urls between the arrows represent REST API endpoints used to interact with models. The models are serialized as corresponding JSON object, and sent through request(response) body.</p>
 <h1>Design Details</h1>
 <h2>Frontend Design</h2>
 <h3>Frontend Components</h3>
 <p>The frontend components are shown in the diagram below.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8b292a08-8f45-46a8-a040-53679c0c8515/Untitled.png" alt="Untitled"></p>
+<p><img src="https://shinhongpark.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F8b292a08-8f45-46a8-a040-53679c0c8515%2FUntitled.png?table=block&id=7112006f-4425-44bf-aa8a-04c0f4795740&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=&cache=v2" alt="Untitled"></p>
 <h3>Frontend Algorithms</h3>
 <p>Sign In</p>
 <ul>
@@ -145,7 +145,7 @@ Footprint | /footprints/<footprint_id> | Get Footprint Detail | X | Edit Footpri
 
 
 <h1>Implementation Plan</h1>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/24bb7d70-b66c-4f1f-95e3-f4a8b63205a8/Untitled.png" alt="Untitled"></p>
+<p><img src="https://shinhongpark.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F24bb7d70-b66c-4f1f-95e3-f4a8b63205a8%2FUntitled.png?table=block&id=31fe596e-63cd-4e81-8574-619f73ab2b8d&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=&cache=v2" alt="Untitled"></p>
 
 
 Feature | Difficulty(1~5) | Estimated Time (hour) | Sprints | Person | Challenge
