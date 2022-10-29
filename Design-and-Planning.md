@@ -9,6 +9,7 @@ Rev. 1.0 2022-10-29 - initial version
 <h1>Model</h1>
 <p><img src="https://shinhongpark.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fbdfbb5c8-3cdd-464c-9f58-adbf1fa64ada%2FUntitled.png?table=block&id=0bc95135-f43f-412b-b6f2-969b6158fce8&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=&cache=v2" alt="Untitled"></p>
 <h1>View</h1>
+<p><img src="notion://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F33031218-bc0f-4ad3-aa8e-88c701c72b5a%2FUntitled.png?table=block&id=aa70d72c-8a0b-41e3-a9ae-17d3f9cbc959&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=542fe32c-491e-40f9-ab67-070ed261a5ed&cache=v2" alt="Untitled"></p>
 <ol>
 <li>Sign in (<code>/signin</code>)
 <ul>
