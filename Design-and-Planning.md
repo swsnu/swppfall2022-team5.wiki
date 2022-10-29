@@ -125,6 +125,23 @@ Rev. 1.0 2022-10-29 - initial version
 <ul>
 <li>onClickUser(userId: number): Redirect to other user’s My Traces page, matched to userId.</li>
 </ul>
+Explore Traces
+
+- onClickFilterByLocationButton(loc: string): Query traces by given loc in location field.
+- onClickFilterByTagButton(tag: string): Query traces by given tag in tag field.
+
+Edit Footprint
+
+- onClickBackButton(): Redirect to the Trace Detail page of trace id belong to.
+- onCLickConfirmButton(): Send a PUT to update footprint.
+
+User Trace List
+
+- onClickTagButton(tag: string): Query traces by given tag in tag field.
+- onClickLocationButton(loc: string): Query traces by given loc in location field.
+- onClickBackButton(): Redirect to User page.
+
+
 <h2>Backend Design</h2>
 
 
