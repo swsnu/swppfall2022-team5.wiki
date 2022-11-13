@@ -150,16 +150,22 @@ User | /signup | X | Register user | X | X
   | /user/<user_id>/followers | Get user’s follower list | X | X | X
   | /user/<user_id>/followings | Get user’s following list | X | X | X
 Trace | /traces | Get other’s trace list | X | X | X
-  | /traces/<trace_id> | Get Trace Detail by trace ID (other’s trace) | X | X | X
-  | /user/<user_id>/traces | Get user’s Trace List | X | X | X
+  | /<user_id>/traces | Get user’s Trace List | X | X | X
+  | /<user_id>/traces/<date> | Get Trace List by date | X | X | X
+  | /traces/id/<trace_id> | Get Trace by ID | X | X | Delete Trace by ID
   | /user/<user_id>/liked | Get user’s Liked Trace List | Like other user’s Trace | X | Unlike other user’s Trace
 Footprint | /footprints/<footprint_id> | Get Footprint Detail | X | Edit Footprint | Delete Footprint
-  | /footprints?date=2022-10-20 | Get my footprints filtered by date | X | X | X
   | /footprints | Get all my footprints (paginated) | Add footprints | X | X
+Photo | /process | Process Photos | X | X | X
+  | /revert | X | X | Revert Photos | X
+Place | /place | Get place by coordinates | X | X | X
+Tag | /tags | Get tag list | X | X | X
+
+
 
 
 <h1>Implementation Plan</h1>
-<p><img src="https://shinhongpark.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F24bb7d70-b66c-4f1f-95e3-f4a8b63205a8%2FUntitled.png?table=block&id=31fe596e-63cd-4e81-8574-619f73ab2b8d&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=&cache=v2" alt="Untitled"></p>
+<p><img src="https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F321912dc-82df-4832-bd7d-931da6443d6c%2FUntitled.png?table=block&id=a33bb988-77bb-4ba2-ae37-818d461d3a58&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=2a3b479e-13cb-40a7-9aaf-4be38111e97a&cache=v2" alt="Untitled"></p>
 
 
 Feature | Difficulty(1~5) | Estimated Time (hour) | Sprints | Person | Challenge
@@ -179,7 +185,7 @@ CI/CD and Deploy | 2 | 10 | 5 | 박신홍, 양주현, | GitHub actions
 
 <h1>Testing Plan</h1>
 <h2>Unit Testing</h2>
-<p>Test on every units (classes, functions). We will try to achieve 85+% coverage.</p>
+<p>Test on every units (classes, functions). We will try to achieve 80+% coverage.</p>
 <ul>
 <li>Frontend (React)
 <ul>
@@ -193,7 +199,7 @@ CI/CD and Deploy | 2 | 10 | 5 | 박신홍, 양주현, | GitHub actions
 </li>
 </ul>
 <h2>Functional Testing</h2>
-<p>Test on every APIs we use in our service. We will try to achieve 85+% coverage.</p>
+<p>Test on every APIs we use in our service. We will try to achieve 80+% coverage.</p>
 <ul>
 <li>Frontend (React)
 <ul>
