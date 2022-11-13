@@ -2,12 +2,14 @@
 
 ```
 Rev. 1.0 2022-10-29 - initial version
+Rev. 1.1 2022-11/13 - after sprint 3
 ```
 
 <h1>System Architecture</h1>
-<p><img src="https://shinhongpark.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc88a165b-e16d-42e2-a4fc-83c206bb8d4d%2FUntitled.png?table=block&id=36bcd96b-cf3f-4123-9984-ea9f1e117a74&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=&cache=v2" alt="Untitled"></p>
+
+<p><img src="https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F5ae80caf-26e0-4513-9193-f39a1239fcc1%2FUntitled.png?table=block&id=a04bf62c-425b-4d1e-b683-bf1904f9389a&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=2a3b479e-13cb-40a7-9aaf-4be38111e97a&cache=v2" alt="Untitled"></p>
 <h1>Model</h1>
-<p><img src="https://shinhongpark.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fbdfbb5c8-3cdd-464c-9f58-adbf1fa64ada%2FUntitled.png?table=block&id=0bc95135-f43f-412b-b6f2-969b6158fce8&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=&cache=v2" alt="Untitled"></p>
+<p><img src="https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F25f52f61-9843-4a4c-8fcc-776208ee1f9c%2FUntitled.png?table=block&id=7024e1f9-9195-4d5f-ade4-b54aa7201e17&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=2a3b479e-13cb-40a7-9aaf-4be38111e97a&cache=v2" alt="Untitled"></p>
 <h1>View</h1>
 <p><img src="https://user-images.githubusercontent.com/75843256/198821923-a82e62f3-4eb5-4ed6-9cbb-1b733fe171a2.png" alt="Untitled"></p>
 <ol>
@@ -30,30 +32,24 @@ Rev. 1.0 2022-10-29 - initial version
 <li>Users can access detailed information of the <code>Trace</code> when they click each <code>Trace</code> block. (Navigate to <strong>Trace</strong> <strong>Detail page</strong>.)</li>
 </ul>
 </li>
-<li>Create Trace (<code>/footprints/create?date=2022-10-20</code>)
+<li>Create Trace (<code>/footprints/create</code>)
 <ul>
 <li>User uploads a set of photo taken on the date. Any photo not taken on the date is ignored.</li>
 <li>If the user clicks Done button, upload the photos to the server.</li>
 <li>The server responds with image urls and other metadata. The client processes the data and reconstruct the create view with pre-filled data.</li>
 </ul>
 </li>
-<li>Trace Detail (<code>/footprints?date=2022-10-20</code>)
+<li>Trace Detail (<code>/footprints</code>)
 <ul>
-<li>Given the <code>date</code> as a query parameter, show the trace (i.e. the list of footprints that belongs to the trace) on the specific date.</li>
+<li>Show the trace (i.e. the list of footprints that belongs to the trace) on the specific date.</li>
 <li>User can navigate through different dates with a calendar view.</li>
 <li>If the user clicks Plus button with a selected date, navigate to <em>Create Trace</em> page.</li>
 </ul>
 </li>
-<li>Footprint Detail (<code>/trace/&lt;trace_id&gt;/&lt;footprint_id&gt;</code>)
+<li>Footprint Detail & Edit (<code>/foorprints/detail/&lt;footprint_id&gt;</code>)
 <ul>
 <li>Display <code>memo</code> of this footprint</li>
 <li>Display <code>photo</code>s and <code>place</code>s of this footprint</li>
-<li>If user clicks edit button, navigate to Footprint Edit page.</li>
-<li>If user clicks delete button, navigate to Trace Detail page.</li>
-</ul>
-</li>
-<li>Footprint Edit (<code>/trace/&lt;trace_id&gt;/&lt;footprint_id&gt;/edit</code>)
-<ul>
 <li>Let users edit footprint.</li>
 <li>User can edit <code>memo</code> of the footprint and <code>place</code> of each photos.</li>
 <li>If user clicks confirm button, navigate to Footprint Detail page.</li>
@@ -85,7 +81,7 @@ Rev. 1.0 2022-10-29 - initial version
 </li>
 </ol>
 <h1>Controller</h1>
-<p><img src="https://shinhongpark.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F37194887-3131-4e52-8c02-0e334ad320ad%2FUntitled.png?table=block&id=0893ce41-fdaa-4760-82a7-21e0085f1951&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=&cache=v2" alt="Untitled"></p>
+<p><img src="https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F6eef0dcb-1808-417a-85e9-4369ceec4fd5%2FUntitled.png?table=block&id=c31b3ed4-2f19-49a4-8057-ebf343ac0b8a&spaceId=78229e4d-dcd0-4f9b-9f5b-681062831227&width=2000&userId=2a3b479e-13cb-40a7-9aaf-4be38111e97a&cache=v2" alt="Untitled"></p>
 <p>The controller design is as shown above. It shows the request - response flow between our views and models. Those urls between the arrows represent REST API endpoints used to interact with models. The models are serialized as corresponding JSON object, and sent through request(response) body.</p>
 <h1>Design Details</h1>
 <h2>Frontend Design</h2>
