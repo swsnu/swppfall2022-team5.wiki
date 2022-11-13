@@ -151,7 +151,7 @@ User | /signup | X | Register user | X | X
   | /user/<user_id>/followings | Get user’s following list | X | X | X
 Trace | /traces | Get other’s trace list | X | X | X
   | /<user_id>/traces | Get user’s Trace List | X | X | X
-  | /<user_id>/traces/<date> | Get Trace List by date | X | X | X
+  | /<user_id>/traces/< date> | Get Trace List by date | X | X | X
   | /traces/id/<trace_id> | Get Trace by ID | X | X | Delete Trace by ID
   | /user/<user_id>/liked | Get user’s Liked Trace List | Like other user’s Trace | X | Unlike other user’s Trace
 Footprint | /footprints/<footprint_id> | Get Footprint Detail | X | Edit Footprint | Delete Footprint
