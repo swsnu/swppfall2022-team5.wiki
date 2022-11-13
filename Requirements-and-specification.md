@@ -14,6 +14,7 @@
   - [Trace Editing Page](#trace-editing-page)
   - [Trace Detail Page](#trace-detail-page)
   - [Explore Page](#explore-page)
+  - [User Page](#user-page)
   - [Liked Traces Page](#liked-traces-page)
 - [Sprint Overview](#sprint-overview)
   - [Sprint 2](#sprint-2)
@@ -33,11 +34,12 @@ You can upload photos of the places and write a simple comment you'd like to sha
 ## Document Revision History
 
 - 2022.10.11: Initial Commit
+- 2022.11.13: First Revision
 
 ## Target Customer
 
 Target customer of our service are as follows:
-- Couples who want to record their memories.
+- Couples who want to record and share their memories.
 - Anyone who wants to keep a journal for their favorite places.
 - Anyone who often has a hard time planning a day trip.
 
@@ -177,7 +179,7 @@ Target customer of our service are as follows:
 - Trigger:
     - User clicks a `Explore` button on the navigation bar.
 - Scenario:
-    - The page display `Trace` s of other users shared.
+    - The page displays `Trace` s of other users shared.
     - Each block of `Trace` shows the thumbnail image, a few preview images, brief `Footprint` informations, uploaded users nickname, and **Like button**.
     - The `Trace` you liked will be scrapped into **Liked Traces page.**
     - Users can access detailed information of the `Trace` when they click each `Trace` block.
@@ -189,6 +191,19 @@ Target customer of our service are as follows:
     - When user clicks **Like button** of not-liked `Trace` , the `Trace` ’s **Like button** will be filled by color, and that `Trace` will be added in the **Liked Traces page**.
     - When user clicks Like button of liked `Trace` , the `Trace` ’s **Like button** will be blank, and `Trace` will be deleted in the **Liked Traces page**.
     - When clicked `Trace` no longer exists, it will alert “The selected `Trace` no longer exists”.
+
+### User Page
+
+- Feature: List all `Trace`s of a specified user.
+- Actors: Users who want to see detailed information of specific user.
+- Precondition: The user has to be authenticated.
+- Trigger:
+  - User clicks profile image of another user, anywhere in the app.
+- Scenario:
+  - The page displays public profile and `Trace`s of the user.
+  - Each block of `Trace` shows the thumbnail image, a few preview images, brief `Footprint` informations.
+- Acceptance Test:
+  - When user clicks `Trace`, navigate to **Detail Page**.
 
 ### Liked Traces Page
 
@@ -224,10 +239,11 @@ Target customer of our service are as follows:
 
 - Place recommendation on each `Footprint` using image file’s meta data and object detection.
 - Features related to editing or deleting `Trace`.
-- Features related to showing other user’s `Trace`.
 
 ### Sprint 4
 
+- User Authentication
+- Features related to showing other user’s `Trace`.
 - Features related to sharing (likes, comment, **Liked Trace page)**
 - Features related to show information (Calendar)
 - Delayed tasks
