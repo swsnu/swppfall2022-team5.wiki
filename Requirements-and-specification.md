@@ -35,6 +35,7 @@ You can upload photos of the places and write a simple comment you'd like to sha
 
 - 2022.10.11: Initial Commit
 - 2022.11.13: First Revision
+- 2022.11.26: Second Revision
 
 ## Target Customer
 
@@ -50,6 +51,7 @@ Target customer of our service are as follows:
 - Date Pop: Developers plan their own travel routes and share them with users. It is simply a platform that promotes travel routes and sells tourism products.
 - Perfect day: If you choose an area, it recommends a place to go, and you can combine several places into a travel route. Other users may recommend places, but advertisements may exist.
 - Instagram: A social networking service that shares photos with others by hashtagging them. Rather than recording the trip, the purpose is to show it to others.
+- Google Timeline: A feature provided by Google Maps that collects metadata of the photos taken by users and creates a timeline view for users.
 
 ### Differences
 
@@ -57,6 +59,7 @@ Target customer of our service are as follows:
 - You can record the exact location, not the coordinates, using the metadata of the photo and the online map API.
 - `Footprinters` visualizes the places you have been so far that you can see them at a glance on the map, helping you remember your past trips or plan for the future trip.
 - You can get detailed travel route information, without advertisements, through other people's memories.
+- Unlike Google Timeline, `Footprinters` allows you to share your footprints, collect and explore others' footprints, etc.
 
 ## User Stories
 
@@ -244,12 +247,13 @@ Target customer of our service are as follows:
 
 - User Authentication
 - Features related to showing other user’s `Trace`.
-- Features related to sharing (likes, comment, **Liked Trace page)**
+- Features related to sharing (likes, **Liked Trace page)**
 - Features related to show information (Calendar)
 - Delayed tasks
 
 ### Sprint 5
 
+- Concentrate on completing the rest of the work perfectly
 - Text Sentiment Analysis feat. CLOVA
 - Increase accuracy of location prediction
 
